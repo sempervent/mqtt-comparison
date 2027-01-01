@@ -72,8 +72,6 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/sempervent/mqtt-comparison
-    - icon: fontawesome/brands/docker
-      link: https://hub.docker.com/r/mqtt-comparison
     - icon: fontawesome/solid/chart-line
       link: https://sempervent.github.io/mqtt-comparison/reports/
   analytics:
