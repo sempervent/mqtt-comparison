@@ -87,7 +87,8 @@ extra:
       our visitors use it.
   generator: false
 nav:
-  - Home: overview.md
+  - Home: index.md
+  - Overview: overview.md
   - 📊 Benchmark Reports:
     - Executive Summary: reports/index.md
     - Language Performance:
@@ -99,8 +100,8 @@ nav:
       - Python: reports/python/index.md
       - R: reports/r/index.md
       - Rust: reports/rust/index.md
-  - 🌐 Live Reports:
-    - Online Dashboard: https://sempervent.github.io/mqtt-comparison/
+  - 📈 Reports entry:
+    - Executive summary: reports/index.md
   - 📚 Documentation:
     - Implementation Matrix: IMPLEMENTATION_MATRIX.md
     - Architecture: ARCHITECTURE.md
