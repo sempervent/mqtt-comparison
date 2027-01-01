@@ -71,11 +71,11 @@ extra:
     provider: mike
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/mqtt-comparison
+      link: https://github.com/sempervent/mqtt-comparison
     - icon: fontawesome/brands/docker
       link: https://hub.docker.com/r/mqtt-comparison
     - icon: fontawesome/solid/chart-line
-      link: https://mqtt-comparison.github.io/reports/
+      link: https://sempervent.github.io/mqtt-comparison/reports/
   analytics:
     provider: google
     property: G-XXXXXXXXXX
