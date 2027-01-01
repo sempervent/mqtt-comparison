@@ -1,5 +1,5 @@
 # Rust MQTT Implementation Dockerfile
-FROM rust:1.75-slim as builder
+FROM rust:1.85-slim AS builder
 
 WORKDIR /app
 
@@ -10,11 +10,11 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Copy Rust project files
-COPY rust/Cargo.toml .
+COPY rust/Cargo.toml rust/Cargo.lock ./
 COPY rust/src/ ./src/
 
 # Build the project
-RUN cargo build --release
+RUN cargo build --release --locked
 
 # Runtime stage
 FROM debian:bookworm-slim

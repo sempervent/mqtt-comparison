@@ -1,6 +1,7 @@
 using MQTTnet;
 using MQTTnet.Client;
 using System.Diagnostics;
+using System.Text.Json;
 using MessagePack;
 using PeterO.Cbor;
 using Google.Protobuf;
@@ -47,8 +48,8 @@ namespace MQTTComparison
 
         public async Task SubscribeAsync()
         {
-            _client.UseApplicationMessageReceivedHandler(OnMessageReceived);
-            
+            _client.ApplicationMessageReceivedAsync += OnMessageReceived;
+
             await _client.SubscribeAsync(new MqttTopicFilterBuilder()
                 .WithTopic(_topic)
                 .WithQualityOfServiceLevel((MQTTnet.Protocol.MqttQualityOfServiceLevel)_qos)
@@ -121,7 +122,7 @@ namespace MQTTComparison
     {
         private static Subscriber? _subscriber;
 
-        public static async Task Main(string[] args)
+        public static async Task RunAsync(string[] args)
         {
             // Parse command line arguments
             var options = ParseArgs(args);
