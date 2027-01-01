@@ -214,7 +214,6 @@ benchmark_results.json
 
 # Rust
 rust/target/
-rust/Cargo.lock
 
 # C/C++
 *.o

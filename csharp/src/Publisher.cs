@@ -1,6 +1,7 @@
 using MQTTnet;
 using MQTTnet.Client;
 using System.Diagnostics;
+using System.Text.Json;
 using MessagePack;
 using PeterO.Cbor;
 using Google.Protobuf;
@@ -79,7 +80,7 @@ namespace MQTTComparison
 
     public class PublisherProgram
     {
-        public static async Task Main(string[] args)
+        public static async Task RunAsync(string[] args)
         {
             // Parse command line arguments
             var options = ParseArgs(args);
